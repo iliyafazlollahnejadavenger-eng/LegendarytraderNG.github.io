@@ -1,0 +1,1 @@
+# LegendarytraderNG.github.io
